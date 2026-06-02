@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitácora marina — Blog de Fundación Marea Viva</title>
+<meta name="description" content="Historias, ciencia y comunidad desde la orilla del Pacífico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2306212F'/><path d='M4 20c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3' stroke='%23FF6B4A' stroke-width='2.4' fill='none'/></svg>">
+</head>
+<body>
+
+<header class="site-header scrolled">
+  <a class="brand" href="index.html" aria-label="Inicio — Fundación Marea Viva">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0A3144"/><path d="M6 25c3.5 0 3.5-4 7-4s3.5 4 7 4 3.5-4 7-4 3.5 4 7 4" stroke="#FF6B4A" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M6 16c3.5 0 3.5-4 7-4s3.5 4 7 4 3.5-4 7-4 3.5 4 7 4" stroke="#F2EFE6" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".55"/></svg>
+    Marea&nbsp;Viva
+  </a>
+  <nav class="nav-desktop" aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="index.html#nosotros">Nosotros</a>
+    <a href="index.html#programas">Programas</a>
+    <a href="blog.html" class="active">Blog</a>
+  </nav>
+  <div class="header-cta">
+    <a href="index.html#contacto" class="btn btn-ghost">Contacto</a>
+    <a href="index.html#donar" class="btn btn-primary">Donar</a>
+  </div>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="nav-overlay" aria-label="Menú móvil">
+  <a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="index.html#programas">Programas</a><a href="blog.html">Blog</a><a href="index.html#donar">Donar</a>
+  <div class="ov-foot"><span>hola@mareaviva.org</span><span>Puerto Vallarta, MX</span></div>
+</nav>
+
+<main>
+  <section class="page-hero wrap">
+    <p class="eyebrow">El blog</p>
+    <h1>Bitácora<br>marina</h1>
+    <p>Crónicas desde el agua: ciencia, comunidad y las pequeñas victorias que devuelven la vida al océano.</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:clamp(70px,11vh,150px)">
+    <!-- Destacado -->
+    <article class="feature-post reveal">
+      <a class="feature-post__img" href="articulo.html"><img src="assets/img/blog-3.jpg" alt="Vista aérea de la costa al amanecer"></a>
+      <div class="feature-post__body">
+        <span class="chip">Destacado · Comunidad</span>
+        <h2>De pescador a guía: cómo Don Refugio salvó su bahía</h2>
+        <p>Durante 30 años vio morir el arrecife frente a su casa. Esta es la historia de cómo decidió hacer algo y arrastró a todo un pueblo con él.</p>
+        <a href="articulo.html" class="link-arrow">Leer el reportaje <span class="arr">→</span></a>
+      </div>
+    </article>
+
+    <!-- Filtro -->
+    <div class="cat-filter" role="group" aria-label="Filtrar por categoría">
+      <button class="on" data-cat="all">Todo</button>
+      <button data-cat="ciencia">Ciencia</button>
+      <button data-cat="vida">Vida marina</button>
+      <button data-cat="comunidad">Comunidad</button>
+      <button data-cat="opinion">Opinión</button>
+    </div>
+
+    <div class="blog-grid">
+      <a class="post reveal" data-cat="vida" href="articulo.html"><div class="post__img"><img src="assets/img/blog-1.jpg" alt="Tortuga marina" loading="lazy"></div><div class="post__body"><span class="chip">Vida marina</span><h3>El regreso silencioso de la tortuga golfina</h3><p class="meta">12 May 2026 · 5 min</p></div></a>
+      <a class="post reveal" data-d="1" data-cat="ciencia" href="articulo.html"><div class="post__img"><img src="assets/img/blog-2.jpg" alt="Arrecife saludable" loading="lazy"></div><div class="post__body"><span class="chip">Ciencia</span><h3>Cómo se cultiva un arrecife desde cero</h3><p class="meta">28 Abr 2026 · 7 min</p></div></a>
+      <a class="post reveal" data-d="2" data-cat="comunidad" href="articulo.html"><div class="post__img"><img src="assets/img/programa-3.jpg" alt="Brigada de limpieza" loading="lazy"></div><div class="post__body"><span class="chip">Comunidad</span><h3>Una temporada en cifras: 42 toneladas menos</h3><p class="meta">02 Abr 2026 · 4 min</p></div></a>
+      <a class="post reveal" data-cat="opinion" href="articulo.html"><div class="post__img"><img src="assets/img/programa-2.jpg" alt="Mar abierto" loading="lazy"></div><div class="post__body"><span class="chip">Opinión</span><h3>El plástico no es el villano: lo somos nosotros</h3><p class="meta">21 Mar 2026 · 6 min</p></div></a>
+      <a class="post reveal" data-d="1" data-cat="ciencia" href="articulo.html"><div class="post__img"><img src="assets/img/programa-1.jpg" alt="Coral colorido" loading="lazy"></div><div class="post__body"><span class="chip">Ciencia</span><h3>Coral resistente al calor: la esperanza tibia</h3><p class="meta">08 Mar 2026 · 8 min</p></div></a>
+      <a class="post reveal" data-d="2" data-cat="comunidad" href="articulo.html"><div class="post__img"><img src="assets/img/historia.jpg" alt="Buzo bajo el agua" loading="lazy"></div><div class="post__body"><span class="chip">Comunidad</span><h3>Mujeres del mar: las buzas de Chamela</h3><p class="meta">25 Feb 2026 · 5 min</p></div></a>
+    </div>
+  </section>
+
+  <!-- newsletter band -->
+  <section class="section impact">
+    <div class="wrap" style="text-align:center;max-width:680px">
+      <p class="eyebrow" style="justify-content:center">No te pierdas nada</p>
+      <h2 style="font-size:clamp(2rem,5vw,3.6rem);margin:18px 0 22px">Una historia del mar, cada mes en tu correo</h2>
+      <form class="newsletter" data-demo style="max-width:440px;margin-inline:auto">
+        <input type="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+        <button type="submit">Suscribirme</button>
+      </form>
+      <p data-msg hidden style="color:var(--coral);margin-top:12px">¡Gracias! Revisa tu correo 🌊</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-mega">MAREA VIVA</div>
+    <div class="footer-bottom" style="border:none">
+      <span>© 2026 Fundación Marea Viva A.C.</span>
+      <span><a href="index.html">Inicio</a> · <a href="index.html#donar" style="color:var(--coral)">Donar</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

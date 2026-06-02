@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diario de campo — Blog de Fundación Semilla</title>
+<meta name="description" content="Historias de aula, educación y comunidad que florecen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23FFF6EA'/><path d='M16 26c0-6 4-8 4-13 0 0-8 1-8 8 0 3 2 5 4 5z' fill='%23C75B39'/><circle cx='16' cy='9' r='3' fill='%23F2A33C'/></svg>">
+</head>
+<body>
+
+<header class="site-header scrolled">
+  <a class="brand" href="index.html" aria-label="Inicio — Fundación Semilla">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#FBEAD3"/><path d="M20 32c0-7 5-9 5-15 0 0-10 1-10 9 0 4 3 6 5 6z" fill="#C75B39"/><circle cx="20" cy="11" r="4" fill="#F2A33C"/></svg>
+    Semilla
+  </a>
+  <nav class="nav-desktop" aria-label="Principal">
+    <a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="index.html#programas">Programas</a><a href="blog.html" class="active">Blog</a>
+  </nav>
+  <div class="header-cta">
+    <a href="index.html#contacto" class="btn btn-ghost">Contacto</a>
+    <a href="index.html#donar" class="btn btn-primary">Apadrinar</a>
+  </div>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<nav class="nav-overlay" aria-label="Menú móvil">
+  <a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="index.html#programas">Programas</a><a href="blog.html">Blog</a><a href="index.html#donar">Apadrinar</a>
+  <div class="ov-foot"><span>hola@fundacionsemilla.org</span><span>Oaxaca, México</span></div>
+</nav>
+
+<main>
+  <section class="page-hero wrap">
+    <p class="eyebrow">El blog</p>
+    <h1>Diario<br>de <span class="italic">campo</span></h1>
+    <p>Lo que pasa dentro de las aulas: historias de niñas y niños, aprendizajes y comunidades que florecen.</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:clamp(70px,11vh,150px)">
+    <article class="feature-post reveal">
+      <a class="feature-post__img" href="articulo.html"><img src="assets/img/historia.jpg" alt="Niña sonriendo en su comunidad"></a>
+      <div class="feature-post__body">
+        <span class="chip">Destacado · Historias</span>
+        <h2>Lucía: de alumna descalza a maestra de su propio pueblo</h2>
+        <p>Caminaba dos horas para llegar a una escuela sin techo. Hoy enseña en un aula que ayudamos a construir. Esta es su historia.</p>
+        <a href="articulo.html" class="link-arrow">Leer la historia <span class="arr">→</span></a>
+      </div>
+    </article>
+
+    <div class="cat-filter" role="group" aria-label="Filtrar por categoría">
+      <button class="on" data-cat="all">Todo</button>
+      <button data-cat="historias">Historias</button>
+      <button data-cat="educacion">Educación</button>
+      <button data-cat="comunidad">Comunidad</button>
+      <button data-cat="nutricion">Nutrición</button>
+    </div>
+
+    <div class="blog-grid">
+      <a class="post reveal" data-cat="educacion" href="articulo.html"><div class="post__img"><img src="assets/img/blog-2.jpg" alt="Estudiantes en clase" loading="lazy"></div><div class="post__body"><span class="chip">Educación</span><h3>Por qué un desayuno cambia una calificación</h3><p class="meta">22 Abr 2026 · 4 min</p></div></a>
+      <a class="post reveal" data-d="1" data-cat="comunidad" href="articulo.html"><div class="post__img"><img src="assets/img/programa-3.jpg" alt="Manos de niños" loading="lazy"></div><div class="post__body"><span class="chip">Comunidad</span><h3>Construimos una escuela con el pueblo entero</h3><p class="meta">14 Abr 2026 · 5 min</p></div></a>
+      <a class="post reveal" data-d="2" data-cat="nutricion" href="articulo.html"><div class="post__img"><img src="assets/img/programa-2.jpg" alt="Aula" loading="lazy"></div><div class="post__body"><span class="chip">Nutrición</span><h3>Un menú pensado por nutriólogas y abuelas</h3><p class="meta">03 Abr 2026 · 4 min</p></div></a>
+      <a class="post reveal" data-cat="historias" href="articulo.html"><div class="post__img"><img src="assets/img/blog-1.jpg" alt="Niña escribiendo" loading="lazy"></div><div class="post__body"><span class="chip">Historias</span><h3>El cuaderno de Diego, lleno de dinosaurios</h3><p class="meta">25 Mar 2026 · 3 min</p></div></a>
+      <a class="post reveal" data-d="1" data-cat="educacion" href="articulo.html"><div class="post__img"><img src="assets/img/programa-1.jpg" alt="Niño leyendo" loading="lazy"></div><div class="post__body"><span class="chip">Educación</span><h3>Leer en voz alta: el método más barato y poderoso</h3><p class="meta">12 Mar 2026 · 6 min</p></div></a>
+      <a class="post reveal" data-d="2" data-cat="comunidad" href="articulo.html"><div class="post__img"><img src="assets/img/hero.jpg" alt="Niña en el aula" loading="lazy"></div><div class="post__body"><span class="chip">Comunidad</span><h3>Las madres que se volvieron maestras</h3><p class="meta">28 Feb 2026 · 5 min</p></div></a>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="wrap" style="text-align:center;max-width:680px">
+      <p class="eyebrow" style="justify-content:center;color:var(--marigold)">No te lo pierdas</p>
+      <h2 style="font-size:clamp(2rem,5vw,3.6rem);margin:18px 0 22px">Una historia que florece, cada mes en tu correo</h2>
+      <form class="newsletter" data-demo style="max-width:440px;margin-inline:auto">
+        <input type="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+        <button type="submit">Suscribirme</button>
+      </form>
+      <p data-msg hidden style="color:var(--marigold);margin-top:12px">¡Gracias por sumarte! 🌱</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-mega">Semilla</div>
+    <div class="footer-bottom" style="border:none">
+      <span>© 2026 Fundación Semilla A.C.</span>
+      <span><a href="index.html">Inicio</a> · <a href="index.html#donar" style="color:var(--marigold)">Apadrinar</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
